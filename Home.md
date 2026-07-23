@@ -49,3 +49,8 @@ export const config = {
 - [GitHub Repository](https://github.com/WoompaLoompa/vendure-clink)
 - [npm Package](https://www.npmjs.com/package/vendure-plugin-bitcoin-lightning-via-clink)
 - [CLINK Protocol](https://github.com/nicokosi/clink)
+
+## Conversations
+- In this repo: https://github.com/WoompaLoompa/vendure-clink/discussions
+- In Vendure GH forum: https://github.com/vendurehq/vendure/discussions/5019
+- In Vendure Discord: https://discord.com/channels/1100672177260478564/1529747875364474921
