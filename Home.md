@@ -22,12 +22,19 @@ import { ClinkPlugin } from 'vendure-plugin-bitcoin-lightning-via-clink';
 export const config = {
   plugins: [
     ClinkPlugin.init({
-      defaultRelays: ['wss://relay.damus.io'],
-      network: 'mainnet',
+      relays: ['wss://relay.damus.io'],
+      webhookSecret: 'your-secure-random-hex',
+      oracle: {
+        provider: 'coingecko',
+        cacheTtlMs: 60000,
+        fallbackProviders: ['kraken'],
+      },
     }),
   ],
 };
 ```
+
+> **Note**: `webhookSecret` is required when using the HTTP webhook fallback. Generate with: `openssl rand -hex 32`
 
 ## Documentation
 
