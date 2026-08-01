@@ -24,6 +24,7 @@ export const config = {
     ClinkPlugin.init({
       relays: ['wss://relay.damus.io'],
       webhookSecret: 'your-secure-random-hex',
+      network: 'mainnet',
       oracle: {
         provider: 'coingecko',
         cacheTtlMs: 60000,
