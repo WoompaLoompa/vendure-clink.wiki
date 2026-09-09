@@ -55,3 +55,4 @@ export const config = {
 - In this repo: https://github.com/WoompaLoompa/vendure-clink/discussions
 - In Vendure GH forum: https://github.com/vendurehq/vendure/discussions/5019
 - In Vendure Discord: https://discord.com/channels/1100672177260478564/1529747875364474921
+- In SN announcement: https://stacker.news/items/1534577/r/06bc1a977d
